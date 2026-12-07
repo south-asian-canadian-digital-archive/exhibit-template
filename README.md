@@ -28,7 +28,9 @@ search engines and link previews read it without running any JavaScript.
 3. Replace the example pages in `src/pages/`.
 4. Push to `main`. Check that the **Build exhibit** action passes.
 5. On the site, add the repository to an Exhibit node. The site creates the
-   webhook and the branch rules itself.
+   webhook itself. Branch protection (no force pushes to, or deletion of,
+   `main` and `build`) comes from the organisation's ruleset on GitHub, not
+   from the site.
 
 ## Develop
 
